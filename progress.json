@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:57:19.537Z",
+  "generated_at": "2027-01-01T18:57:21.614Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -68,6 +68,45 @@
       "last_pushed_at": "2026-11-24T21:38:19.953Z",
       "language": "python",
       "lines": 5
+    },
+    "problem:1268": {
+      "kind": "problem",
+      "id": "1268",
+      "title": "Tensor Puzzle: Ones Vector from First Principles",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1268",
+      "path": "problems/1268-tensor-puzzle-ones-vector-from-first-principles",
+      "first_solved_at": "2026-12-25T11:47:53.851Z",
+      "last_pushed_at": "2026-12-25T11:47:53.851Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:1269": {
+      "kind": "problem",
+      "id": "1269",
+      "title": "Tensor Puzzle: Sum a Vector with a Dot Product",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1269",
+      "path": "problems/1269-tensor-puzzle-sum-a-vector-with-a-dot-product",
+      "first_solved_at": "2026-12-25T11:48:54.324Z",
+      "last_pushed_at": "2026-12-25T11:48:54.324Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:1270": {
+      "kind": "problem",
+      "id": "1270",
+      "title": "Tensor Puzzle: Outer Product via Broadcasting",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1270",
+      "path": "problems/1270-tensor-puzzle-outer-product-via-broadcasting",
+      "first_solved_at": "2026-12-25T11:53:11.922Z",
+      "last_pushed_at": "2026-12-25T11:53:11.922Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
