@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:57:23.826Z",
+  "generated_at": "2027-01-01T18:57:26.015Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -133,6 +133,32 @@
       "last_pushed_at": "2026-12-28T11:36:07.506Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:1273": {
+      "kind": "problem",
+      "id": "1273",
+      "title": "Tensor Puzzle: Upper-Triangular Ones Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1273",
+      "path": "problems/1273-tensor-puzzle-upper-triangular-ones-matrix",
+      "first_solved_at": "2026-12-30T18:55:26.714Z",
+      "last_pushed_at": "2026-12-30T18:55:26.714Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:1275": {
+      "kind": "problem",
+      "id": "1275",
+      "title": "Tensor Puzzle: First-Order Difference",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1275",
+      "path": "problems/1275-tensor-puzzle-first-order-difference",
+      "first_solved_at": "2026-12-30T19:23:29.499Z",
+      "last_pushed_at": "2026-12-30T19:23:29.499Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
