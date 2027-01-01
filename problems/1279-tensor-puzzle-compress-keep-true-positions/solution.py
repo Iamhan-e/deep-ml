@@ -7,9 +7,9 @@ def compress(g: np.ndarray, v: np.ndarray) -> np.ndarray:
     z= []
     for i in range(n):
         
-        if g[i] == True:
+        if g[i]:
             z.append(v[i])
     while len(z) != n:
         z.append(0)
-    return z
+    return np.array(z, dtype=v.dtype)
         
